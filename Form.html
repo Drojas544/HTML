@@ -1,0 +1,98 @@
+<html> </html> <!DOCTYPE html>
+
+<html lang="es">
+
+<table>
+    <caption>Resultados de Ventas del Primer Trimestre</caption>
+    <thead>
+        <tr>
+            <th>Producto</th>
+            <th>Descripcion</th>
+            <th>Precio</th>
+        </tr>
+    </thead>
+    
+    <tbody>
+        <tr>
+            <td>Portátiles</td>
+            <td>120</td>
+            <td>72.000€</td>
+        </tr>
+    </tbody>
+
+    <tfoot>
+        <tr>
+            <th>Total</th>
+            <td>370</td>
+            <td>159.500€</td>
+        </tr>
+    </tfoot>
+</table>
+
+<form action="/procesar-datos" method="post" enctype="multipart/form-data" autocomplete="on">
+    <!-- Aquí se añadirían los elementos de control del formulario, como inputs, textareas, etc. -->
+    <label for="username">Nombre de usuario:</label><br>
+    <input type="text" id="username" name="username"><br>
+    <button type="submit">Enviar</button>
+
+    <!-- Método 1: Usando el atributo "for" -->
+<label for="nombreUsuario">Nombre:</label>
+<input type="text" id="nombreUsuario" name="nombreUsuario">
+<!-- Método 2: Anidando el input dentro del label -->
+<label>
+Apellido:
+<input type="text" name="apellidoUsuario">
+</label>
+
+<label for="colorInput">Elige un color:</label>
+<input type="color" id="colorInput" name="color" value="#ff0000">
+<label for="rangeInput">Valor (0-100):</label>
+<input type="range" id="rangeInput" name="points" min="0" max="100" value="50">
+<label for="urlInput">Tu sitio web:</label>
+<input type="url" id="urlInput" name="website" placeholder="https://ejemplo.com">
+<label for="searchInput">Buscar:</label>
+<input type="search" id="searchInput" name="query" placeholder="Escribe aquí para buscar">
+<label for="timeInput">Hora de la reunión:</label>
+<input type="time" id="timeInput" name="meetingTime" value="14:30">
+<label for="datetimeLocalInput">Fecha y Hora del evento:</label>
+<input type="datetime-local" id="datetimeLocalInput" name="eventDateTime">
+<label for="weekInput">Semana del año:</label>
+<input type="week" id="weekInput" name="weekOfYear">
+<label for="monthInput">Mes y año:</label>
+<input type="month" id="monthInput" name="monthAndYear">
+<label for="fileInput">Subir archivo:</label>
+<input type="file" id="fileInput" name="document" accept=".pdf,.doc,.docx">
+
+<label for="comment">Comentario:</label>
+<textarea id="comment" name="userComment" rows="5" cols="40" placeholder="Escribe tu comentario aquí...">Texto predeterminado (opcional)
+</textarea>
+
+<!-- Botón de envío (para formularios) -->
+<button type="submit">Enviar</button>
+<!-- Botón de reinicio (para formularios) -->
+<button type="reset">Limpiar</button>
+<!-- Botón genérico (para scripts JavaScript) -->
+<button type="button">Más información</button>
+
+<form>
+<fieldset>
+<legend>Datos personales</legend>
+<label for="nombre">Nombre:</label>
+<input type="text" id="nombre" name="nombre" required>
+<br><br>
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" required>
+</fieldset>
+<fieldset>
+<legend>Datos de envío</legend>>
+<label for="direccion">Dirección:</label>
+<input type="text" id="direccion" name="direccion" required>
+<br><br>
+<label for="postal_code">Código postal:</label>
+<input type="text" id="postal_code" name="postal_code" required>
+</fieldset>
+<br>
+<button type="submit">Enviar pedido</button>
+</form>
+
+</form>
