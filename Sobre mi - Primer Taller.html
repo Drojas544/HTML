@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" 
+        content="width=device-width, initial-scale=1.0">
+    <title>Primer Taller Practico de HTML</title>
+    <meta name="description" 
+        content="Primer Taller Practico de HTML">
+    <meta name="author" 
+        content="Dylan"> 
+    <meta name="keywords" 
+        content="Primer Taller Practico de HTML"> 
+    <meta property="og:title" 
+        content="Primer Taller Practico de HTML">
+    <meta property="og:description" 
+        content="página web personal que incluya: información básica sobre ti, una sección con tus intereses o proyectos, un formulario para que los visitantes puedan contactarte y una tabla con datos relevantes">    
+</head>
+
+<body>
+
+    <header>
+        <img src="https://media.licdn.com/dms/image/v2/D4E03AQEYwBFBSXAHWg/profile-displayphoto-shrink_400_400/B4EZUXP0XtHMAg-/0/1739851778445?e=2147483647&v=beta&t=R5sy_PA5yCFGCjZJM54gnW5yp1QxW59LNnALBcScLNQ" alt="Foto personal">
+        <h1>DYLAN LEANDRO ROJAS RIOS</h1>
+        <aside>
+            <h2>QUE VAS A VER</h2>
+            <nav>
+                <ul>
+                    <li><a href="/blog">Sobre Mi</a></li>
+                    <li><a href="/tabla">Tabla de Habilidades</a></li>
+                    <li><a href="/formulario">Formulario de Contacto</a></li>
+                </ul>
+            </nav>
+        </aside>
+    </header>
+
+    <main>
+        <section id="inicio">
+            <h2>Contador Publico</h2>
+            <article>
+                <header>
+                    <p>Publicado el <time datetime="2025-09-22">22 de septiembre de 2025</time></p>
+                </header>
+                <p>
+                    Contador Público con cualidades profesionales integrales, con capacidad analítica, siempre atento a los detalles y buen trabajo en equipo, desarrollando continuamente habilidades y destrezas que contribuyan a la mejora continua tanto personal como empresarial, aplicando los conocimientos adquiridos en mi vida profesional, laboral y personal.
+                </p>
+            </article>
+        </section>
+
+    <hr>
+
+         <section id="tablas">
+            <table>
+                <caption>EXPERENCIA</caption>
+
+                <style>
+                    table {
+                    width: 50%;
+                    margin: 50px auto;
+                    box-shadow: 0px 4px 10px rgba(74, 163, 91, 0.5);
+                    }
+                </style>
+
+                <thead>
+                    <tr>
+                        <th>Institucion</th>
+                        <th>Curso</th>
+                        <th>Año de Grado</th>
+                    </tr>
+                </thead>
+    
+    <tbody>
+        <tr>
+            <td>Politecnico Grancolombiano</td>
+            <td>Especializacion en Finanzas</td>
+            <td>2025</td>
+        </tr>
+        <tr>
+            <td>Fundacion Universitaria del Area Andina</td>
+            <td>Contador Publico</td>
+            <td>2018</td>
+        </tr>
+        <tr>
+            <td>SENA</td>
+            <td>Tecnologo en Contabilibidad</td>
+            <td>2015</td>
+        </tr>
+    </tbody>
+            </table>
+
+            <table>
+    <caption>INFORMACION PERSONAL</caption>
+
+    <style>
+        table {
+            width: 50%;
+            margin: 50px auto;
+            box-shadow: 0px 4px 10px rgba(74, 163, 91, 0.5);
+        }
+    </style>
+
+    <thead>
+        <tr>
+            <th></th>
+            <th></th>
+        </tr>
+    </thead>
+    
+    <tbody>
+        <tr>
+            <td>MAIL</td>
+            <td>drojas544@hotmail.com</td>
+        </tr>
+        <tr>
+            <td>Telefono</td>
+            <td>+57 320 9878707</td>
+        </tr>
+    </tbody>
+            </table>
+    
+        </section>
+
+         <hr>
+
+    <form action="/procesar-datos" method="post" autocomplete="on" enctype="multipart/form-data">
+
+                    <fieldset>
+                        <legend>Datos Personales</legend>
+
+                        <p>
+                            <label for="nombre">Nombre Completo:</label><br>
+                            <input type="text" id="nombre" name="nombre" required minlength="3" maxlength="50"
+                                placeholder="Escribe tu nombre aquí" autofocus>
+                        </p>
+
+                        <p>
+                            <label for="email">Correo Electrónico:</label><br>
+                            <input type="email" id="email" name="email" required placeholder="tu@correo.com">
+                        </p>
+
+                        <p>
+                            <label for="telefono">Teléfono (formato: +34-123-456-789):</label><br>
+                            <input type="tel" id="telefono" name="telefono" required pattern="\+\d{2}-\d{3}-\d{3}-\d{3}"
+                                title="El formato debe ser +XX-XXX-XXX-XXX">
+                        </p>
+
+                        <p>
+                            <label for="password">Crear Contraseña:</label><br>
+                            <input type="password" id="password" name="password" required
+                                pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+                                title="Debe contener al menos un número, una mayúscula, una minúscula y 8 o más caracteres.">
+                        </p>
+
+                        <p>
+                            <label for="edad">Edad (entre 18 y 99):</label><br>
+                            <input type="number" id="edad" name="edad" min="18" max="99">
+                        </p>
+                    </fieldset>
+    </form>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mi Sitio Web. Todos los derechos reservados.</p>
+        <p>
+            <a href="#privacidad">Política de Privacidad</a> |
+            <a href="#terminos">Términos de Servicio</a>
+        </p>
+    </footer>
+
+</body>
+
+</html>
+
+
+

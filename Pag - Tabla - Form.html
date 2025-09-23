@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafeteria</title>
+    <meta name="description" content="Pagina Web Cafeteria">
+    <meta name="author" content="Dylan"> 
+    <meta name="keywords" content="Cafeteria de Dylan"> 
+    <meta property="og:title" content="Cafeteria de Dylan">
+    <meta property="og:description" content="Cafeteria de Dylan">    
+</head>
+
+<style>
+        /* Estilo del encabezado */
+        header {
+            background-color: #08a823;
+            color: rgb(0, 0, 0);
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header img {
+            border-radius: 50%;
+            margin-bottom: 0px;
+            width: 500px;
+            height: auto;
+        }
+
+        header h1 {
+            margin: 10px 0;
+            font-family: 'Calibri', sans-serif;
+            font-size: 55px;
+        }
+
+        aside {
+            background-color: #02580d;
+            color: white;
+            padding: 25px;
+            margin-top: 20px;
+            border-radius: 50px;
+            max-width: 900px;
+        }
+
+        aside h2 {
+            text-align: center;
+            font-family: Calibri, sans-serif;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            padding: 5;
+            margin: 50;
+        }
+
+        nav ul li {
+            margin-right: 50px;
+        }         
+
+        aside nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-family: Calibri, sans-serif;
+        }
+
+        aside {
+            background-color: #333;
+            padding: 2px;
+            width: 669px;
+        }
+
+        /* Estilo table */
+        table {
+            width: 50%;
+            margin: 50px auto;
+            box-shadow: 0px 4px 10px rgba(74, 163, 91, 0.5);
+        }
+
+        /* Estilo Caption */
+        caption {
+            font-size: 35px;
+            font-weight: bold;
+            font-family: 'Calibri', sans-serif;
+            margin-bottom: 20px;
+            color: #08a823;
+        }
+
+        /* Estilo celda thead */
+        thead {
+            background-color: #08a823;
+            color: white;
+        }
+
+        /* Estilo Borde */
+        th, td {
+            text-align: center;
+            border: 1px solid #08a823;
+        }
+
+        /* Estilo thead */
+        th {
+            font-size: 25px;
+            font-weight: bold;
+            font-family: 'Calibri', sans-serif;
+            font-style: italic;
+        }
+
+        /* Estilo tbody */
+        td {
+            font-size: 15px;
+            font-family: 'Calibri', sans-serif;
+        }
+
+        /* Espaciado entre celdas */
+        td, th {
+            padding:10px;
+        }
+    </style>
+
+<body>
+    <!-- Encabezado principal del sitio -->
+    <header>
+        <!-- Logo del sitio -->
+        <img src="https://media.zummocorp.com/Blog/tendencias-diseno-cafeterias-zummo-2-1690800887mnq1G.webp" alt="Logo del sitio">
+        
+        <!-- Título principal -->
+        <h1>CAFETERIA DYLAN´S</h1>
+        
+        <!-- Sidebar de navegación adicional -->
+        <aside>
+            <h2>MENU</h2>
+            <nav>
+                <ul>
+                    <li><a href="/table">Menu</a></li>
+                    <li><a href="/blog">Formulario</a></li>
+                    <li><a href="/articulos">Artículos Relacionados</a></li>
+                    <li><a href="#">Contacto</a></li>
+                    <li><a href="#">Acerca de</a></li>
+                </ul>
+            </nav>
+        </aside>
+    </header>
+</body>
+
+<table>
+    
+    <caption>Menu Cafeteria Dylan´s </caption>
+    
+    <style>
+
+    </style>
+
+    <thead>
+        <tr>
+            <th>Producto</th>
+            <th>Descripcion</th>
+            <th>Precio</th>
+        </tr>
+    </thead>
+    
+    <tbody>
+        <tr>
+            <td rowspan="2">Bebidas Calientes</td>
+            <td>Cafe Latte</td>
+            <td>5.000 COP</td>
+        </tr>
+        <tr>
+            <td>Cafe Americano</td>
+            <td>6.000 COP</td>
+        </tr>
+        <tr>
+            <td rowspan="2">Bebidas Frias</td>
+            <td>Gaseosa</td>
+            <td>5.000 COP</td>
+        </tr>
+        <tr>
+            <td>Jugo Natural</td>
+            <td>8.000 COP</td>
+        </tr>
+        <tr>
+            <td rowspan="3">Postres</td>
+            <td>Merengon</td>
+            <td>10.000 COP</td>
+        </tr>
+        <tr>
+            <td>Gelatina </td>
+            <td>6.000 COP</td>
+        </tr>
+        <tr>
+            <td>Arroz con leche </td>
+            <td>4.000 COP</td>
+        </tr>
+        <tr>
+            <td rowspan="4">Snack</td>
+            <td>M&M Negros</td>
+            <td>4.900 COP</td>
+        </tr>
+        <tr>
+            <td>M&M Mani </td>
+            <td>4.900 COP</td>
+        </tr>
+        <tr>
+            <td>Gomas Trululu </td>
+            <td>3.500 COP</td>
+        </tr>
+        <tr>
+            <td>Sparkies </td>
+            <td>2.000 COP</td>
+        </tr>
+    </tbody>
+</table>
+
+<form action="/procesar-datos" method="post" enctype="multipart/form-data" autocomplete="on">
+    <!-- Aquí se añadirían los elementos de control del formulario, como inputs, textareas, etc. -->
+    <label for="username">Nombre de usuario:</label><br>
+    <input type="text" id="username" name="username"><br>
+    <button type="submit">Enviar</button>
+
+    <!-- Método 1: Usando el atributo "for" -->
+<label for="nombreUsuario">Nombre:</label>
+<input type="text" id="nombreUsuario" name="nombreUsuario">
+<!-- Método 2: Anidando el input dentro del label -->
+<label>
+Apellido:
+<input type="text" name="apellidoUsuario">
+</label>
+
+<label for="colorInput">Elige un color:</label>
+<input type="color" id="colorInput" name="color" value="#ff0000">
+<label for="rangeInput">Valor (0-100):</label>
+<input type="range" id="rangeInput" name="points" min="0" max="100" value="50">
+<label for="urlInput">Tu sitio web:</label>
+<input type="url" id="urlInput" name="website" placeholder="https://ejemplo.com">
+<label for="searchInput">Buscar:</label>
+<input type="search" id="searchInput" name="query" placeholder="Escribe aquí para buscar">
+<label for="timeInput">Hora de la reunión:</label>
+<input type="time" id="timeInput" name="meetingTime" value="14:30">
+<label for="datetimeLocalInput">Fecha y Hora del evento:</label>
+<input type="datetime-local" id="datetimeLocalInput" name="eventDateTime">
+<label for="weekInput">Semana del año:</label>
+<input type="week" id="weekInput" name="weekOfYear">
+<label for="monthInput">Mes y año:</label>
+<input type="month" id="monthInput" name="monthAndYear">
+<label for="fileInput">Subir archivo:</label>
+<input type="file" id="fileInput" name="document" accept=".pdf,.doc,.docx">
+
+<label for="comment">Comentario:</label>
+<textarea id="comment" name="userComment" rows="5" cols="40" placeholder="Escribe tu comentario aquí...">Texto predeterminado (opcional)
+</textarea>
+
+<!-- Botón de envío (para formularios) -->
+<button type="submit">Enviar</button>
+<!-- Botón de reinicio (para formularios) -->
+<button type="reset">Limpiar</button>
+<!-- Botón genérico (para scripts JavaScript) -->
+<button type="button">Más información</button>
+
+<form>
+<fieldset>
+<legend>Datos personales</legend>
+<label for="nombre">Nombre:</label>
+<input type="text" id="nombre" name="nombre" required>
+<br><br>
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" required>
+</fieldset>
+<fieldset>
+<legend>Datos de envío</legend>>
+<label for="direccion">Dirección:</label>
+<input type="text" id="direccion" name="direccion" required>
+<br><br>
+<label for="postal_code">Código postal:</label>
+<input type="text" id="postal_code" name="postal_code" required>
+</fieldset>
+<br>
+<button type="submit">Enviar pedido</button>
+</form>
+
+</form>
+
+</body>
+</html>
