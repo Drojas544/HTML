@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" 
+        content="width=device-width, initial-scale=1.0">
+    <title>Primer Taller Practico de HTML</title>
+    <meta name="description" 
+        content="Primer Taller Practico de HTML">
+    <meta name="author" 
+        content="Dylan"> 
+    <meta name="keywords" 
+        content="Primer Taller Practico de HTML"> 
+    <meta property="og:title" 
+        content="Primer Taller Practico de HTML">
+    <meta property="og:description" 
+        content="página web personal que incluya: información básica sobre ti, una sección con tus intereses o proyectos, un formulario para que los visitantes puedan contactarte y una tabla con datos relevantes">    
+</head>
+
+<body>
+
+    <header>
+        <img src="https://media.licdn.com/dms/image/v2/D4E03AQEYwBFBSXAHWg/profile-displayphoto-shrink_400_400/B4EZUXP0XtHMAg-/0/1739851778445?e=2147483647&v=beta&t=R5sy_PA5yCFGCjZJM54gnW5yp1QxW59LNnALBcScLNQ" alt="Foto personal">
+        <h1>DYLAN LEANDRO ROJAS RIOS</h1>
+        <aside>
+            <h2>MENU</h2>
+            <nav>
+                <ul>
+                    <li><a href="/Sobre mi - Primer Taller.html">Sobre Mi</a></li>
+                    <li><a href="/Tabla de Habilidades.html">Tabla de Habilidades</a></li>
+                    <li><a href="/Fomulario de Contacto.html">Formulario de Contacto</a></li>
+                </ul>
+            </nav>
+        </aside>
+    </header>
+
+    <main>
+
+        <section id="formulario">
+
+             <h2>FORMULARIO DE CONTACTO</h2>
+
+    <form>
+
+            <p>
+                    <label for="nombre">Nombre Completo:</label><br>
+                    <input type="text" id="nombre" name="nombre"
+                    placeholder="Escribe tu nombre aquí">
+            </p>
+
+            <p>
+                    <label for="email">Correo Electrónico:</label><br>
+                    <input type="email" id="email" name="email" 
+                        placeholder="tu@correo.com">
+            </p>
+
+            <p>
+                    <label for="telefono">Teléfono:</label><br>
+                    <input type="tel" id="telefono" name="telefono"  pattern="\d{10}"
+                        placeholder="XXXXXXXXXX">
+            </p>
+
+            <p>
+                    <label for="Mensaje">Mensaje:</label><br>
+                    <input type="text" id="mensaje" name="mensaje">
+            </p>
+                        
+            <button type="submit">Enviar</button>
+    </form>
+
+        </section>
+
+
+             <hr>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mi Sitio Web. Todos los derechos reservados.</p>
+        <p>
+            <a href="#privacidad">Política de Privacidad</a> |
+            <a href="#terminos">Términos de Servicio</a>
+        </p>
+    </footer>
+
+</body>
+
+</html>
